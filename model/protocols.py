@@ -52,3 +52,6 @@ class Barricade(ABC):
 class Enemy(ABC):
     pass
 
+
+class RigidBody:
+    pass
